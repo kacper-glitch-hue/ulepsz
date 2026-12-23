@@ -1,0 +1,246 @@
+categories:
+  glowki:
+    material: PLAYER_HEAD
+    display-name: '&eUlepszanie główki'
+    slot: 20
+    upgrade:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &7%actual-upgrade%&r &f→ &f%upgrade-next%'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#34EC2A&nʟᴘᴍ, ᴀʙʏ ᴜʟᴇᴘꜱᴢʏᴄ&r &8⇆ &#FCFF00ᴘᴘᴍ, ᴀʙʏ ᴢᴏʙᴀᴄᴢʏᴄ ᴘᴏᴅɢʟᴀᴅ'
+      - ''
+    max-level:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &4ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &#FF0000&lMAX &f→ &#FF0000&lMAX'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#FF0000&nᴏꜱɪᴀɢɴɪᴇᴛᴏ ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+    preview:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - '{enchants}'
+      - ''
+  klata:
+    material: LEATHER_CHESTPLATE
+    display-name: '&eUlepszanie klaty'
+    slot: 21
+    upgrade:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &7%actual-upgrade%&r &f→ &f%upgrade-next%'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#34EC2A&nʟᴘᴍ, ᴀʙʏ ᴜʟᴇᴘꜱᴢʏᴄ&r &8⇆ &#FCFF00ᴘᴘᴍ, ᴀʙʏ ᴢᴏʙᴀᴄᴢʏᴄ ᴘᴏᴅɢʟᴀᴅ'
+      - ''
+    max-level:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &4ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &#FF0000&lMAX &f→ &#FF0000&lMAX'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#FF0000&nᴏꜱɪᴀɢɴɪᴇᴛᴏ ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+    preview:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - '{enchants}'
+      - ''
+  elytra:
+    material: ELYTRA
+    display-name: '&eUlepszanie elytry'
+    slot: 22
+    upgrade:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &7%actual-upgrade%&r &f→ &f%upgrade-next%'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#34EC2A&nʟᴘᴍ, ᴀʙʏ ᴜʟᴇᴘꜱᴢʏᴄ&r &8⇆ &#FCFF00ᴘᴘᴍ, ᴀʙʏ ᴢᴏʙᴀᴄᴢʏᴄ ᴘᴏᴅɢʟᴀᴅ'
+      - ''
+    max-level:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &4ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &#FF0000&lMAX &f→ &#FF0000&lMAX'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#FF0000&nᴏꜱɪᴀɢɴɪᴇᴛᴏ ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+    preview:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - '{enchants}'
+      - ''
+  spodnie:
+    material: LEATHER_LEGGINGS
+    display-name: '&eUlepszanie spodni'
+    slot: 23
+    upgrade:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &7%actual-upgrade%&r &f→ &f%upgrade-next%'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#34EC2A&nʟᴘᴍ, ᴀʙʏ ᴜʟᴇᴘꜱᴢʏᴄ&r &8⇆ &#FCFF00ᴘᴘᴍ, ᴀʙʏ ᴢᴏʙᴀᴄᴢʏᴄ ᴘᴏᴅɢʟᴀᴅ'
+      - ''
+    max-level:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &4ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &#FF0000&lMAX &f→ &#FF0000&lMAX'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#FF0000&nᴏꜱɪᴀɢɴɪᴇᴛᴏ ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+    preview:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - '{enchants}'
+      - ''
+  buty:
+    material: LEATHER_BOOTS
+    display-name: '&eUlepszanie butów'
+    slot: 24
+    upgrade:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &7%actual-upgrade%&r &f→ &f%upgrade-next%'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#34EC2A&nʟᴘᴍ, ᴀʙʏ ᴜʟᴇᴘꜱᴢʏᴄ&r &8⇆ &#FCFF00ᴘᴘᴍ, ᴀʙʏ ᴢᴏʙᴀᴄᴢʏᴄ ᴘᴏᴅɢʟᴀᴅ'
+      - ''
+    max-level:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &4ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &#FF0000&lMAX &f→ &#FF0000&lMAX'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#FF0000&nᴏꜱɪᴀɢɴɪᴇᴛᴏ ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+    preview:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - '{enchants}'
+      - ''
+  miecz:
+    material: NETHERITE_SWORD
+    display-name: '&eUlepszanie miecza'
+    slot: 30
+    upgrade:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &7%actual-upgrade%&r &f→ &f%upgrade-next%'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#34EC2A&nʟᴘᴍ, ᴀʙʏ ᴜʟᴇᴘꜱᴢʏᴄ&r &8⇆ &#FCFF00ᴘᴘᴍ, ᴀʙʏ ᴢᴏʙᴀᴄᴢʏᴄ ᴘᴏᴅɢʟᴀᴅ'
+      - ''
+    max-level:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &4ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &#FF0000&lMAX &f→ &#FF0000&lMAX'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#FF0000&nᴏꜱɪᴀɢɴɪᴇᴛᴏ ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+    preview:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - '{enchants}'
+      - ''
+  kilof:
+    material: NETHERITE_PICKAXE
+    display-name: '&eUlepszanie kilofa'
+    slot: 32
+    upgrade:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &7%actual-upgrade%&r &f→ &f%upgrade-next%'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#34EC2A&nʟᴘᴍ, ᴀʙʏ ᴜʟᴇᴘꜱᴢʏᴄ&r &8⇆ &#FCFF00ᴘᴘᴍ, ᴀʙʏ ᴢᴏʙᴀᴄᴢʏᴄ ᴘᴏᴅɢʟᴀᴅ'
+      - ''
+    max-level:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &4ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+      - ' &8· &fNazwa Ulepszenia:'
+      - ' &8↳ &#FF0000&lMAX &f→ &#FF0000&lMAX'
+      - ''
+      - '{enchants}'
+      - ''
+      - ' &#FF0000&nᴏꜱɪᴀɢɴɪᴇᴛᴏ ᴍᴀᴋꜱʏᴍᴀʟɴʏ ᴘᴏᴢɪᴏᴍ!'
+      - ''
+    preview:
+      lore:
+      - ''
+      - ' &8· &fKoszt: &#56FF00%upgrade-cost%'
+      - ''
+      - '{enchants}'
+      - ''

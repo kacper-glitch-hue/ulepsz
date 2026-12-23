@@ -1,0 +1,14 @@
+name: Ulepsz
+version: '1.0'
+main: pl.ulepsz.UlepszPlugin
+api-version: '1.21'
+softdepend: [Vault]
+commands:
+  ulepsz:
+    description: Menu ulepszen
+  aulepsz:
+    description: Zarzadzanie ulepszeniami
+    permission: ulepsz.admin
+permissions:
+  ulepsz.admin:
+    default: op
